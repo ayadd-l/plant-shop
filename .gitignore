@@ -1,0 +1,40 @@
+# Bloom Bazaar — Git Ignore
+
+# Configuration (contains credentials)
+config.php
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Node (if any)
+node_modules/
+package-lock.json
+
+# Environment
+.env
+.env.local
